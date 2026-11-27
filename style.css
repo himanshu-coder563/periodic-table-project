@@ -1,0 +1,214 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #071426, #152b49, #071426);
+    color: white;
+    min-height: 100vh;
+}
+
+.header {
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.header h1 {
+    font-size: 38px;
+    color: #5ee7ff;
+    text-shadow: 0 0 15px #00bfff;
+}
+
+.header p {
+    margin-top: 10px;
+    color: #c4d8ee;
+}
+
+.container {
+    width: 96%;
+    max-width: 1450px;
+    margin: auto;
+}
+
+.search-section {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 20px auto 30px;
+    flex-wrap: wrap;
+}
+
+.search-section input,
+.search-section select {
+    padding: 14px;
+    border: 1px solid #4d789e;
+    border-radius: 10px;
+    background: #10243e;
+    color: white;
+    font-size: 14px;
+    outline: none;
+}
+
+.search-section input {
+    width: min(500px, 100%);
+}
+
+.search-section select {
+    min-width: 190px;
+}
+
+.periodic-table {
+    display: grid;
+    grid-template-columns: repeat(18, minmax(42px, 1fr));
+    gap: 5px;
+    overflow-x: auto;
+    padding: 12px;
+    perspective: 1000px;
+}
+
+.element {
+    min-height: 85px;
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 9px;
+    padding: 5px 2px;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.35);
+}
+
+.element:hover {
+    transform: translateY(-7px) scale(1.08);
+    box-shadow: 0 10px 25px rgba(0,220,255,0.4);
+    z-index: 2;
+}
+
+.element .number {
+    display: block;
+    text-align: left;
+    font-size: 10px;
+    padding-left: 3px;
+}
+
+.element .symbol {
+    display: block;
+    font-size: 23px;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+.element .name {
+    display: block;
+    font-size: 9px;
+    overflow-wrap: anywhere;
+}
+
+.element .mass {
+    display: block;
+    font-size: 9px;
+    margin-top: 3px;
+}
+
+.Nonmetal {
+    background: #278b65;
+}
+
+.Noble-gas {
+    background: #7d52bb;
+}
+
+.Alkali-metal {
+    background: #bd5151;
+}
+
+.Alkaline-earth-metal {
+    background: #bb813b;
+}
+
+.Metalloid {
+    background: #378c9a;
+}
+
+.Halogen {
+    background: #5276bd;
+}
+
+.Transition-metal {
+    background: #526c88;
+}
+
+.Post-transition-metal {
+    background: #697b8a;
+}
+
+.Lanthanide {
+    background: #a04f91;
+}
+
+.Actinide {
+    background: #c05d76;
+}
+
+.element-details {
+    margin: 35px auto;
+    padding: 30px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(25, 93, 188, 0.2);
+    border-radius: 15px;
+    text-align: center;
+    min-height: 150px;
+    box-shadow: 0 10px 30px rgba(56, 241, 5, 0.3);
+}
+
+.element-details h2 {
+    color: #5ee7ff;
+    margin-bottom: 15px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #b9cde2;
+}
+
+@media (max-width: 700px) {
+    .header h1 {
+        font-size: 28px;
+    }
+
+    .periodic-table {
+        grid-template-columns: repeat(18, 55px);
+        overflow-x: auto;
+    }
+}
+
+.detail-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 25px;
+    text-align: left;
+}
+
+.detail-grid p {
+    padding: 14px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 8px;
+    overflow-wrap: anywhere;
+}
+
+.configuration {
+    grid-column: 1 / -1;
+    line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+    .detail-grid {
+        grid-template-columns: 1fr;
+    }
+}
+

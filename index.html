@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Periodic Table</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>⚛ Periodic Table</h1>
+        <p>Explore the World of Chemical Elements</p>
+    </header>
+
+    <main class="container">
+
+        <section class="search-section">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search element by name, symbol or atomic number..."
+            >
+
+            <select id="categoryFilter">
+                <option value="all">All Categories</option>
+                <option value="Nonmetal">Nonmetal</option>
+                <option value="Noble gas">Noble Gas</option>
+                <option value="Alkali metal">Alkali Metal</option>
+                <option value="Alkaline earth metal">Alkaline Earth Metal</option>
+                <option value="Metalloid">Metalloid</option>
+                <option value="Halogen">Halogen</option>
+                <option value="Transition metal">Transition Metal</option>
+                <option value="Post-transition metal">Post-transition Metal</option>
+                <option value="Lanthanide">Lanthanide</option>
+                <option value="Actinide">Actinide</option>
+            </select>
+        </section>
+
+        <section class="periodic-table" id="periodicTable">
+            <!-- Elements will appear here using JavaScript -->
+        </section>
+
+        <section class="element-details" id="elementDetails">
+            <h2>Select an Element</h2>
+            <p>Click any element to see its details.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Periodic Table Project | B.Tech</p>
+        <p>Designed using HTML, CSS & JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
